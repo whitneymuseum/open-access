@@ -1349,7 +1349,7 @@ id,getty_ulan_id,wikidata_id,display_name,begin_date,end_date
 10273,500294148,Q77348697,Yuri Masnyj,1976,0
 850,500010243,Q13560740,Alice Trumbull Mason,1904,1971
 10304,,Q42315256,T. Kelly Mason,1964,0
-13300,500331432,,Andrew Masullo,1957,0
+13300,500331432,Q28663090,Andrew Masullo,1957,0
 4792,500381563,Q63038130,Jill Mathis,1964,0
 9303,,Q2302825,Sophie Matisse,1965,0
 3592,500000316,Q953717,Gordon Matta-Clark,1943,1978
@@ -3763,7 +3763,7 @@ id,getty_ulan_id,wikidata_id,display_name,begin_date,end_date
 20432,,,Votan Henriquez,1974,1974
 20430,,,River Garza,1994,1994
 20536,,Q63213679,Carroll Sockwell,1943,1992
-20535,,,Baseera Khan,1980,0
+20535,,Q51336978,Baseera Khan,1980,0
 20540,500523397,Q75013396,Mundo Meza,1955,1985
 20429,,,Natalie Ball,1980,1980
 20428,,,Cara Romero,1977,1977
@@ -3828,7 +3828,7 @@ id,getty_ulan_id,wikidata_id,display_name,begin_date,end_date
 20522,500784159,Q64009661,Pao Houa Her,1982,0
 20469,,Q106617090,Sofía Córdova,1985,0
 20764,,,Le’Andra LeSeur,1989,0
-20465,,,Gabriella Torres-Ferrer,1987,0
+20465,,Q125212706,Gabriella Torres-Ferrer,1987,0
 19067,,,Ayanna Dozier,1990,0
 20791,500122114,Q103849821,Cliff Joseph,1922,2020
 20836,,,Genesis Báez,0,0
@@ -3866,7 +3866,7 @@ id,getty_ulan_id,wikidata_id,display_name,begin_date,end_date
 20784,,Q86010342,Mimi Ọnụọha,1989,0
 9727,500114636,Q6387683,Ken Goldberg,1961,0
 8450,500122521,Q5578394,Golan Levin,1972,0
-18614,,,Carla Gannis,1970,0
+18614,,Q19571899,Carla Gannis,1970,0
 9202,,,Julian Bleecker,1966,0
 20185,,,LaTurbo Avedon,1988,0
 8923,,Q6968129,Natalie Bookchin,1962,0
@@ -3894,7 +3894,7 @@ id,getty_ulan_id,wikidata_id,display_name,begin_date,end_date
 9195,,Q7322735,Ricardo Miranda Zúñiga,1971,0
 8206,,,Zhang Ga,0,0
 8448,500290893,Q7437280,Scott Snibbe,1969,0
-19861,,,Sam Lavigne,1981,0
+19861,,Q93317679,Sam Lavigne,1981,0
 19546,,Q6832483,Michael Mandiberg,1977,0
 8451,,,William Bradford Paley,1958,0
 8176,,,Robert Nideffer,1964,0
@@ -4026,7 +4026,7 @@ id,getty_ulan_id,wikidata_id,display_name,begin_date,end_date
 20762,,,Christopher Harris,1962,0
 16717,,,Constantina Zavitsanos,1977,0
 19616,,,Steven Fragale,1984,0
-21047,,,Lotus L. Kang,1985,0
+21047,,Q125543437,Lotus L. Kang,1985,0
 20993,500196202,Q1901598,Rigoberto Torres,1960,0
 21390,,Q132963659,Donna Huanca,1980,0
 21516,,Q123708008,Tidawhitney Lek,1992,0
@@ -4080,35 +4080,42 @@ id,getty_ulan_id,wikidata_id,display_name,begin_date,end_date
 21658,,Q98828670,Louis Carlos Bernal,1941,1993
 21827,500524627,Q6376313,Katherine Bradford,1942,0
 21762,,Q5398352,Eslanda Cardozo Goode Robeson,1895,1965
+21100,500082260,,Eduardo Carrillo,1937,1997
 20341,,Q19845118,Mel Casas,0,0
 21811,,,Leo Castañeda,1988,0
+21819,,,Mo Costello,0,0
 21745,,Q137396855,Carmen de Monteflores,1933,0
 21705,500118732,Q16728731,Nancy Dwyer,1954,0
+21770,,,Enzo Camacho & Ami Lien,0,0
 21070,500783405,Q62050682,Jes Fan,1990,0
 13420,500099012,Q66245,Oskar Fischinger,1900,1967
 21090,500061992,Q60371283,Rupert García,1941,0
+21812,,,Ignacio Gatica,1988,0
 21683,500331126,Q23683388,Eunice Golden,1927,2025
 21736,,Q130421180,Emilie Louise Gossiaux,1989,0
 21765,500333951,Q28871547,Janet Olivia Henry,1947,0
 21804,,Q5400977,Ester Hernandez,1944,0
 21610,,Q135393786,Beulah Loomis Hyde,1886,1983
+21735,,,Akira Ikezoe,1979,0
 21773,,,Norman Scott Johnson,0,0
 20331,500450275,Q20870737,Barbara Jones-Hogu,0,0
 21828,,Q3194367,KAWS,1974,0
 21734,500450215,Q121070919,Fidelma Cadmus Kirstein,1906,1991
 20996,,Q42224253,Robert Kobayashi,1925,2015
 20318,500382304,Q1741200,Kiki Kogelnik,0,0
+19427,,,Carolyn Lazard,1987,1987
 21694,,,Kang Seung Lee,1978,0
 20466,,Q45127559,Miguel Luciano,1972,0
 21706,,Q7351822,Roberto Márquez,1959,0
 21838,,,Emilio Martínez Poppe,1993,0
 14242,,Q21260487,Barbara McCullough,1945,0
 21563,,,Operator,2016,0
-21660,,,Grace Rosario Perkins,1986,0
+21660,,Q116746647,Grace Rosario Perkins,1986,0
 21817,,,David Pfau,1985,0
 21739,,Q94415599,Anna Ridler,1985,0
 20562,500195657,Q18161547,Veronica Ryan,1956,0
 21782,,,James Schmitz,1975,0
+21760,,,Jasmin Sian,1969,0
 21586,500487571,Q74409658,Mary Sully,1896,1963
 21825,,,Becky Suss,1980,0
 21626,500330938,Q94519537,Ho Tam,1962,0
